@@ -1,0 +1,208 @@
+.cv-page {
+  min-height: 100vh;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  background: #f7f9fc;
+  color: #222;
+}
+
+/* LANGUAGE */
+.cv-language-switch {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cv-language-switch button {
+  border: none;
+  padding: 12px 22px;
+  margin: 0 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+  transition: 0.3s;
+}
+
+.cv-language-switch button.active {
+  background: #e50914;
+  color: white;
+}
+
+/* PROFILE */
+.cv-profile-card {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cv-avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e50914;
+  margin-bottom: 20px;
+  display: block;       
+  margin: 0 auto 20px;   
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.cv-profile-card h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.cv-profile-card h2 {
+  color: #e50914;
+  margin-bottom: 20px;
+}
+
+.cv-intro {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* SECTION */
+.cv-section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.cv-section h3 {
+  margin-bottom: 18px;
+  border-left: 4px solid #e50914;
+  padding-left: 10px;
+}
+
+/* EDUCATION */
+.edu-school {
+  margin-top: 15px;
+}
+
+.edu-major {
+  margin-top: 12px;
+}
+
+/* SKILLS */
+.cv-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cv-skills span {
+  background: #eef2f7;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+/* PROJECT */
+.cv-project {
+  background: #fafafa;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.cv-project h4 {
+  color: #e50914;
+  margin-bottom: 12px;
+}
+
+.cv-project p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.project-meta {
+  margin-top: 10px;
+}
+
+/* CONTACT */
+.cv-contact-item {
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+/* LINKS */
+a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* DOWNLOAD */
+.cv-download-wrapper {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.cv-download-btn {
+  border: none;
+  cursor: pointer;
+  padding: 14px 30px;
+  background: #e50914;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .cv-page {
+    padding: 20px;
+  }
+
+  .cv-avatar {
+    width: 130px;
+    height: 130px;
+  }
+
+  .cv-profile-card h1 {
+    font-size: 26px;
+  }
+
+  .cv-profile-card h2 {
+    font-size: 20px;
+  }
+
+  .cv-section {
+    padding: 18px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .cv-page {
+    padding: 14px;
+  }
+
+  .cv-language-switch button {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .cv-download-btn {
+    width: 100%;
+  }
+
+  .cv-profile-card h1 {
+    font-size: 22px;
+  }
+
+  .cv-profile-card h2 {
+    font-size: 18px;
+  }
+
+  .cv-intro {
+    font-size: 14px;
+  }
+}

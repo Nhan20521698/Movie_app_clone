@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# cache
+.cache/
+
+# build
+build/
+dist/
+
+# env
+.env
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# npm
+package-lock.json
+npm-debug.log*

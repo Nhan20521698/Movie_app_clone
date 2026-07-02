@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lucida Sans', sans-serif;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar .container {
+  background-color: #141414;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* LOGO */
+.header img {
+  height: 50px;
+  cursor: pointer;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  background: #333;
+  border-radius: 6px;
+}
+
+/* USER */
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login:hover {
+  background: white;
+  color: black;
+}
+
+.signup {
+  background: #e50914;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.signup:hover {
+  background: #f40612;
+}
+
+/* =========================
+   AVATAR + DROPDOWN
+========================= */
+
+.user-box {
+  position: relative;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #e50914;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: #1c1c1c;
+  padding: 16px;
+  border-radius: 12px;
+  min-width: 200px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  animation: fadeIn 0.25s ease;
+  z-index: 999;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.dropdown p {
+  margin-bottom: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+}
+
+.dropdown button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #e50914;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.dropdown button:hover {
+  background: #ff1e1e;
+  transform: scale(1.05);
+}
+
+/* =========================
+   HAMBURGER MENU
+========================= */
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.close-btn {
+  display: none;
+  font-size: 22px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+  .header img {
+    height: 45px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links li {
+    font-size: 14px;
+  }
+
+  .login,
+  .signup {
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   MOBILE MENU (QUAN TRỌNG)
+========================= */
+
+@media (max-width: 768px) {
+
+  .menu-icon {
+    display: block;
+    color: white;
+  }
+
+  /* MENU TRƯỢT */
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 70%;
+    height: 100vh;
+    background: #141414;
+    flex-direction: column;
+    padding: 40px 20px;
+    transition: 0.3s;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .close-btn {
+    display: block;
+  }
+
+  .nav-links li {
+    padding: 15px 0;
+    font-size: 18px;
+  }
+
+  /* USER */
+  .nav-user {
+    gap: 6px;
+  }
+
+  .login,
+  .signup {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+
+  /* 🔥 DROPDOWN MOBILE FIX */
+  .dropdown {
+    position: fixed;
+    top: 70px;
+    left: 10px;
+    right: 10px;
+    width: auto;
+    padding: 20px;
+  }
+
+  .dropdown p {
+    font-size: 16px;
+  }
+
+  .dropdown button {
+    font-size: 16px;
+    padding: 14px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .header img {
+    height: 40px;
+  }
+
+  .avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .login,
+  .signup {
+    font-size: 12px;
+  }
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
